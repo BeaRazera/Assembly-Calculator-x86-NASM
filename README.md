@@ -31,7 +31,3 @@ An interactive command-line calculator developed in x86 Assembly (NASM syntax, L
 
 ### Locally on Linux
 Requires **NASM** and a 32-bit x86 linker (`ld`):
-
-1. Assemble the source file:
-   ```bash
-   nasm -f elf32 calculator.asm -o calculator.o
